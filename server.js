@@ -127,8 +127,6 @@ app.post("/api/chat", async (req, res) => {
     }
 });
 
-app.listen(PORT, () => {
-    console.log(
-        `IT Helpdesk running at http://localhost:${PORT}`
-    );
+app.listen(PORT, "0.0.0.0", () => {
+    console.log(`IT Helpdesk running on port ${PORT}`);
 });
