@@ -1,0 +1,21 @@
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: it-helpdesk-deployment
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: it-helpdesk
+  template:
+    metadata:
+      labels:
+        app: it-helpdesk
+    spec:
+      containers:
+        - name: it-helpdesk
+          image: it-helpdesk:1.0
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 3000
