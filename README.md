@@ -181,3 +181,8 @@ The assistant is intended to provide general troubleshooting guidance for:
 - Network problems
 
 The assistant does not access college systems, create tickets, or verify credentials. Users should never submit passwords or verification codes.
+
+# Screenshots and Evidence
+
+screenshots is located in screenshots folder
+
